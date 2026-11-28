@@ -216,10 +216,14 @@
         <a class="skillsitem" data-category="Full_Stack_Web_Developer Development_tools"><img src="files/logo/gcloud.png" alt="Google Cloud"><span class="skillsitemtext">Google Cloud</span></a>
         <a class="skillsitem" data-category="Full_Stack_Web_Developer Creative_Tools Library"><img src="files/logo/ytdlp.png" alt="yt-dlp"><span class="skillsitemtext">yt-dlp</span></a>
         <a class="skillsitem" data-category="Full_Stack_Web_Developer Creative_Tools"><img src="files/logo/ffmpeg.png" alt="FFmpeg"><span class="skillsitemtext">FFmpeg</span></a>
+        <a class="skillsitem" data-category="Full_Stack_Web_Developer Library"><img src="files/logo/capacitor.png" alt="Capacitor"><span class="skillsitemtext">Capacitor</span></a>
+        <a class="skillsitem" data-category="Full_Stack_Web_Developer"><img src="files/logo/android.png" alt="Android"><span class="skillsitemtext">Android (APK)</span></a>
+        <a class="skillsitem" data-category="Full_Stack_Web_Developer Library"><img src="files/logo/baileys.png" alt="Baileys"><span class="skillsitemtext">Baileys</span></a>
 
         <!-- Databases -->
         <a class="skillsitem" data-category="Full_Stack_Web_Developer Full_Stack_Data_Analyst Database_management"><img src="files/logo/mysql.png" alt="MySQL"><span class="skillsitemtext">MySQL</span></a>
         <a class="skillsitem" data-category="Full_Stack_Web_Developer Database_management"><img src="files/logo/sqlite.png" alt="SQLite"><span class="skillsitemtext">SQLite</span></a>
+        <a class="skillsitem" data-category="Full_Stack_Web_Developer Database_management Development_tools"><img src="files/logo/firebase.png" alt="Firebase"><span class="skillsitemtext">Firebase</span></a>
         <a class="skillsitem" data-category="Full_Stack_Data_Analyst Database_management Development_tools"><img src="files/logo/HeidiSQL.png" alt="HeidiSQL"><span class="skillsitemtext">HeidiSQL</span></a>
         <a class="skillsitem" data-category="Full_Stack_Web_Developer Database_management Development_tools"><img src="files/logo/xampp.png" alt="XAMPP"><span class="skillsitemtext">XAMPP</span></a>
 
@@ -247,9 +251,11 @@
         <!-- Development Tools -->
         <a class="skillsitem" data-category="Development_tools"><img src="files/logo/git.png" alt="Git"><span class="skillsitemtext">Git</span></a>
         <a class="skillsitem" data-category="Development_tools Full_Stack_Web_Developer"><img src="files/logo/github.png" alt="GitHub"><span class="skillsitemtext">GitHub</span></a>
+        <a class="skillsitem" data-category="Development_tools Developer_Office_Tools"><img src="files/logo/vscode.png" alt="VS Code"><span class="skillsitemtext">VS Code</span></a>
         <a class="skillsitem" data-category="Development_tools"><img src="files/logo/jira.png" alt="Jira"><span class="skillsitemtext">Jira</span></a>
         <a class="skillsitem" data-category="Development_tools Full_Stack_Web_Developer"><img src="files/logo/ngrok.png" alt="ngrok"><span class="skillsitemtext">ngrok</span></a>
         <a class="skillsitem" data-category="Development_tools Developer_Office_Tools"><img src="files/logo/powershell.png" alt="PowerShell"><span class="skillsitemtext">PowerShell</span></a>
+        <a class="skillsitem" data-category="Development_tools Developer_Office_Tools"><img src="files/logo/linux.png" alt="Linux"><span class="skillsitemtext">Linux</span></a>
 
         <!-- Office & Utilities -->
         <a class="skillsitem" data-category="Developer_Office_Tools"><img src="files/logo/word.png" alt="MS Word"><span class="skillsitemtext">MS Word</span></a>
@@ -452,15 +458,57 @@
           </div>
           <div class="project-footer1">
             <p class="projectname">My Habit – Habit Tracker Dashboard</p>
-            <span class="projectdescription">A personal habit-tracking dashboard for building consistent daily routines. Users can create habits, check them off each day, and monitor their progress through completion stats and visual summaries. Built with HTML, CSS, and vanilla JavaScript on a Flask backend with an SQLite database, the app features light and dark themes and a responsive layout designed for both desktop and mobile check-ins.</span>
+            <span class="projectdescription">A cross-platform habit tracker for building consistent daily routines. Users can create habits, check them off each day, and monitor their progress through completion stats and visual summaries, with light and dark themes and a responsive layout. Built with HTML, CSS, and vanilla JavaScript on a Flask backend (migrated from MySQL to SQLite), it is available as a Windows desktop app and an Android APK built with Capacitor via GitHub Actions, and uses Firebase Google login so each user's habits sync across devices.</span>
             <button class="seemore-btn" onclick="event.stopPropagation(); toggleDescription(this)">See more</button>
-            <div class="project-footer-bottom1">
-              <p class="projectcategory2">Web Development</p>
+            <div class="project-footer-bottom">
+              <button class="projectbtn" onclick="event.stopPropagation(); window.open('https://github.com/LuthfieBudie/my-habit', '_blank')">
+                <i class="fa-brands fa-github"></i> See Project
+              </button>
+              <p class="projectcategory1">Web Development</p>
             </div>
           </div>
         </div>
 
+        <!-- PROJECT 15 -->
+        <div class="projectitem" data-category="web-developer entertainment">
+          <div class="projectimage"
+               onclick="openProjectModal(this)"
+               data-images='["files/Projects/Project15.jpg"]'
+               data-name="Google Drive Video Player">
+            <img src="files/Projects/Project15.jpg" alt="Google Drive Video Player" class="static-img">
+            <img src="files/Projects/Project15.jpg" alt="Google Drive Video Player Preview" class="gif-img">
+          </div>
+          <div class="project-footer1">
+            <p class="projectname">Video Drive Player</p>
+            <span class="projectdescription">A mobile-first video streaming app that plays videos straight from your own Google Drive. Each user adds their own API key and Drive folders in their Profile (saved in the browser), so the app works for anyone without a shared server. Features infinite scroll that loads 10 videos at a time, favorites synced from Drive Starred, auto and custom playlists, and a dark pastel-gradient UI, also packaged as an Android APK built through GitHub Actions.</span>
+            <button class="seemore-btn" onclick="event.stopPropagation(); toggleDescription(this)">See more</button>
+            <div class="project-footer-bottom">
+              <button class="projectbtn" onclick="event.stopPropagation(); window.open('https://github.com/LuthfieBudie/Video-Player', '_blank')">
+                <i class="fa-brands fa-github"></i> See Project
+              </button>
+              <p class="projectcategory1">Web Development</p>
+            </div>
+          </div>
+        </div>
 
+        <!-- PROJECT 16 -->
+        <div class="projectitem" data-category="software">
+          <div class="projectimage"
+               onclick="openProjectModal(this)"
+               data-images='["files/Projects/Project16.png"]'
+               data-name="WhatsApp Sound Sticker Bot">
+            <img src="files/Projects/Project16.png" alt="WhatsApp Sound Sticker Bot" class="static-img">
+            <img src="files/Projects/Project16.png" alt="WhatsApp Sound Sticker Bot Preview" class="gif-img">
+          </div>
+          <div class="project-footer1">
+            <p class="projectname">WhatsApp Sound Sticker Bot</p>
+            <span class="projectdescription">A WhatsApp bot that turns videos into stickers with sound. Built with Node.js and the Baileys library and linked as a device to a personal WhatsApp number, it listens for a simple ".s" command, processes the video a user sends, and replies with a ready-to-use sound sticker, with no extra app needed.</span>
+            <button class="seemore-btn" onclick="event.stopPropagation(); toggleDescription(this)">See more</button>
+            <div class="project-footer-bottom1">
+              <p class="projectcategory2">Bot Development</p>
+            </div>
+          </div>
+        </div>
 
 
         <!-- PROJECT 9 -->
@@ -1021,7 +1069,7 @@
         <a class="contactitem" href="mailto:luthfiebandika@gmail.com">
           <i class="fa-solid fa-envelope"></i>
           <span class="title">EMAIL</span>
-          <span class="desc">luthfiebandika@gmail.com</span>
+          <span class="desc">luthfiebudieandika@gmail.com</span>
         </a>
         <a class="contactitem" href="https://www.linkedin.com/in/luthfie-budie-5045201a0/" target="_blank" rel="noopener">
           <i class="fa-brands fa-linkedin"></i>
@@ -1041,7 +1089,7 @@
         <a class="contactitem">
           <i class="fa-solid fa-location-dot"></i>
           <span class="title">ADDRESS</span>
-          <span class="desc">Kota Medan, Sumatera Utara, Indonesia</span>
+          <span class="desc">Cilandak, South Jakarta, Indonesia</span>
         </a>
       </div>
       <div class="update-wrapper">
